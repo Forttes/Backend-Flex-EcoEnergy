@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre": "Zona Industrial Norte",
+        "limite_kwh": 5000
+    },
+    {
+        "id": 2,
+        "nombre": "Zona Comercial Centro",
+        "limite_kwh": 3000
+    },
+    {
+        "id": 3,
+        "nombre": "Zona Residencial Sur",
+        "limite_kwh": 2000
+    }
+]

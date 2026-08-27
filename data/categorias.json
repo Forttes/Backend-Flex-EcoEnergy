@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre": "Iluminación",
+        "descripcion": "Dispositivos de iluminación LED y convencionales"
+    },
+    {
+        "id": 2,
+        "nombre": "Climatización",
+        "descripcion": "Equipos de aire acondicionado, calefacción y ventilación"
+    },
+    {
+        "id": 3,
+        "nombre": "Motores",
+        "descripcion": "Motores eléctricos, bombas y compresores"
+    }
+]

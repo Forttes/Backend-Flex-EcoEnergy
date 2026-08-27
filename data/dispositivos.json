@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "nombre": "Luminaria LED 100W",
+        "consumo_kwh": 100,
+        "zona_id": 1,
+        "categoria_id": 1
+    },
+    {
+        "id": 2,
+        "nombre": "Aire Acondicionado 5kW",
+        "consumo_kwh": 500,
+        "zona_id": 1,
+        "categoria_id": 2
+    },
+    {
+        "id": 3,
+        "nombre": "Motor Bomba 10kW",
+        "consumo_kwh": 600,
+        "zona_id": 1,
+        "categoria_id": 3
+    },
+    {
+        "id": 4,
+        "nombre": "Luminaria LED 50W",
+        "consumo_kwh": 50,
+        "zona_id": 2,
+        "categoria_id": 1
+    },
+    {
+        "id": 5,
+        "nombre": "Aire Acondicionado 3kW",
+        "consumo_kwh": 300,
+        "zona_id": 2,
+        "categoria_id": 2
+    },
+    {
+        "id": 6,
+        "nombre": "Motor Bomba 5kW",
+        "consumo_kwh": 250,
+        "zona_id": 2,
+        "categoria_id": 3
+    },
+    {
+        "id": 7,
+        "nombre": "Luminaria LED 80W",
+        "consumo_kwh": 80,
+        "zona_id": 3,
+        "categoria_id": 1
+    },
+    {
+        "id": 8,
+        "nombre": "Motor Ventilador 2kW",
+        "consumo_kwh": 200,
+        "zona_id": 3,
+        "categoria_id": 3
+    }
+]

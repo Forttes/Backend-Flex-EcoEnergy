@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Zonas de Consumo{% endblock %}
+
+{% block contenido %}
+    <h1 class="display-5 fw-bold mb-4">🌍 Zonas de Consumo</h1>
+    <p class="text-muted mb-4">Monitoreo de consumo energético por zona</p>
+
+    {% if zonas %}
+        <div class="row g-4">
+            {% for zona in zonas %}
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-zona h-100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">{{ zona.nombre }}</h5>
+                            <hr>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary d-block mb-1">
+                                    📊 Límite: {{ zona.limite_kwh }} kWh
+                                </span>
+                                <span class="badge bg-info text-dark d-block">
+                                    🔌 {{ zona.dispositivos|length }} dispositivos
+                                </span>
+                            </div>
+                            <a href="{% url 'detalle_zona' zona.id %}" class="btn btn-success btn-sm w-100">
+                                Ver detalle →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="alert alert-warning" role="alert">
+            <strong>⚠️ No hay zonas disponibles</strong>
+            <p class="mb-0">Verifica que los archivos JSON estén en <code>data/</code></p>
+        </div>
+    {% endif %}
+{% endblock %}
