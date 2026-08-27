@@ -82,14 +82,15 @@
 <body>
     <nav class="navbar navbar-expand-lg navbar-custom">
         <div class="container">
-            <a class="navbar-brand" href="{% url 'lista_zonas' %}">⚡ EcoEnergy</a>
+            <a class="navbar-brand" href="{% url 'zonas:lista_zonas' %}">⚡ EcoEnergy</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="{% url 'lista_zonas' %}">🏠 Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="{% url 'lista_zonas' %}">📍 Zonas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'zonas:lista_zonas' %}">🏠 Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'zonas:lista_zonas' %}">📍 Zonas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'zonas:resumen_zonas' %}">📊 Resumen</a></li>
                 </ul>
             </div>
         </div>

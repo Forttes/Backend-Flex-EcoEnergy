@@ -1,6 +1,6 @@
-from django.urls import path, include
+# config/urls.py
+from django.urls import include, path
 
 urlpatterns = [
-    path('', include('zonas.urls')),
-    path('zonas/', include('zonas.urls')),
+    path("", include("zonas.urls")),
 ]

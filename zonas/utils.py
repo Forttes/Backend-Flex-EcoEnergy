@@ -19,34 +19,34 @@ def obtener_zonas():
     Obtiene todas las zonas con sus dispositivos y cálculos
     Retorna lista de zonas enriquecidas
     """
-    # Cargar datos
+    
     zonas = cargar_json('zonas.json')
     dispositivos = cargar_json('dispositivos.json')
     categorias = cargar_json('categorias.json')
     
-    # Crear diccionarios para búsqueda rápida
+    
     categorias_dict = {categoria['id']: categoria for categoria in categorias}
     
-    # Procesar cada zona
+    
     for zona in zonas:
-        # 1. Filtrar dispositivos de esta zona
+        
         zona['dispositivos'] = [
             dispositivo for dispositivo in dispositivos
             if dispositivo.get('zona_id') == zona['id']
         ]
         
-        # 2. Agregar categoría a cada dispositivo
+        
         for dispositivo in zona['dispositivos']:
             categoria_id = dispositivo.get('categoria_id')
             dispositivo['categoria'] = categorias_dict.get(categoria_id, {})
         
-        # 3. Calcular consumo total
+        
         zona['consumo_total'] = sum(
             dispositivo.get('consumo_kwh', 0) 
             for dispositivo in zona['dispositivos']
         )
         
-        # 4. Determinar estado
+        
         if zona['consumo_total'] > zona['limite_kwh']:
             zona['estado'] = 'ALERTA'
         else:
